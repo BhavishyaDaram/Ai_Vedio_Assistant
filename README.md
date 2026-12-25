@@ -396,6 +396,3 @@ Potential improvements include:
 The goal of this project was to explore how **Generative AI and Retrieval-Augmented Generation can be applied to unstructured video content** and turn long-form media into an interactive knowledge source.
 
 Instead of simply watching a video, users can **search, summarize, extract insights, and interact with its content using natural language.**
----
-
-If you found this project useful, feel free to explore the repository and share your feedback.
