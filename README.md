@@ -388,7 +388,6 @@ Potential improvements include:
 * Advanced reranking for retrieval
 * Multimodal video understanding
 * Speaker identification
-* Cloud deployment optimization
 * Improved evaluation metrics for RAG retrieval and answer quality
 
 ## Project Goal
